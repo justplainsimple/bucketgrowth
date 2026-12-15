@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
-	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.2
+	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.78.1
 	github.com/dustin/go-humanize v1.1.0
 	github.com/urfave/cli/v2 v2.27.7
 )
